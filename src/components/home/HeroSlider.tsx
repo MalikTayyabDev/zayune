@@ -13,7 +13,7 @@ const SLIDE_MS = 6200;
 const slides = [
   {
     id: 1,
-    image: "/editorial/hero-sweater-stack.jpg",
+    image: "/products/atelier/butterfly-sweater.jpg",
     eyebrow: "Atelier edit",
     title: "Butterfly Crochet Sweater.",
     subtitle:
