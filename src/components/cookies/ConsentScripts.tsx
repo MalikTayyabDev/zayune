@@ -49,6 +49,24 @@ export function ConsentScripts() {
     document.head.appendChild(inline);
   }, [analytics, gaId]);
 
+  // Metricool tracker — loads after analytics cookie consent
+  useEffect(() => {
+    if (!analytics || typeof window === "undefined") return;
+    if (document.getElementById("zayune-metricool")) return;
+
+    const s = document.createElement("script");
+    s.id = "zayune-metricool";
+    s.async = true;
+    s.src = "https://tracker.metricool.com/resources/be.js";
+    s.onload = () => {
+      const w = window as Window & {
+        beTracker?: { t: (opts: { hash: string }) => void };
+      };
+      w.beTracker?.t({ hash: "8ed3c16dcf5dc1d28c119eded7699e7a" });
+    };
+    document.head.appendChild(s);
+  }, [analytics]);
+
   useEffect(() => {
     if (!marketing || !metaId || typeof window === "undefined") return;
     if (document.getElementById("zayune-meta-pixel")) return;
