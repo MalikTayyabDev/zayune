@@ -36,7 +36,7 @@ export default function AboutPage() {
           <div className="relative aspect-[4/5] overflow-hidden bg-stone/40">
             <Image
               src={siteImages.studio.flowersBook}
-              alt="ZAYUNE studio — handmade crochet flowers in progress"
+              alt="Handmade crochet sunflowers by a sunlit window — ZAYUNE studio mood"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"

@@ -13,7 +13,7 @@ const SLIDE_MS = 6200;
 const slides = [
   {
     id: 1,
-    image: "/products/atelier/butterfly-sweater.jpg",
+    image: "/editorial/hero-sweater-stack.jpg",
     eyebrow: "Atelier edit",
     title: "Butterfly Crochet Sweater.",
     subtitle:
@@ -23,7 +23,7 @@ const slides = [
   },
   {
     id: 2,
-    image: "/products/winter/beanie.jpg",
+    image: "/editorial/hero-hands-yarn.jpg",
     eyebrow: "Winter Special",
     title: "Designed, not just made.",
     subtitle:
@@ -33,7 +33,7 @@ const slides = [
   },
   {
     id: 3,
-    image: "/products/winter/scarf.jpg",
+    image: "/editorial/hero-scarf-fold.jpg",
     eyebrow: "Chunky layers",
     title: "Scarves built for cold days.",
     subtitle: "Oversized crochet mufflers — cozy, giftable, bundle-ready.",
@@ -42,10 +42,11 @@ const slides = [
   },
   {
     id: 4,
-    image: "/products/dawat/gajra.jpg",
+    image: "/editorial/hero-crochet-flowers.jpg",
     eyebrow: "Mehndi edit",
     title: "Crochet gajras & clips.",
-    subtitle: "Handmade flower hair pieces for mehndi, walima guests, and festive outfits.",
+    subtitle:
+      "Handmade flower hair pieces for mehndi, walima guests, and festive outfits.",
     cta: "Shop mehndi",
     href: "/shop/mehndi",
   },

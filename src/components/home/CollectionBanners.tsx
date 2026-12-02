@@ -9,25 +9,25 @@ const pieces = [
   {
     title: "Sweaters",
     href: "/shop/sweaters-cardigans",
-    image: "/products/atelier/butterfly-sweater.jpg",
+    image: "/editorial/banner-sweater-beige.jpg",
     note: "Butterfly Sweater",
   },
   {
     title: "Baby & Kids",
     href: "/shop/baby-kids",
-    image: "/products/encore/baby-blanket.jpg",
+    image: "/editorial/blog-baby-blanket.jpg",
     note: "Blankets & loveys",
   },
   {
     title: "Bags",
     href: "/shop/bags-pouches",
-    image: "/products/encore/market-bag.jpg",
+    image: "/editorial/banner-crochet-bags.jpg",
     note: "Granny market tote",
   },
   {
     title: "Beanies & Hats",
     href: "/shop/beanies-hats",
-    image: "/products/winter/beanie.jpg",
+    image: "/editorial/blog-winter-beanie.jpg",
     note: "Winter bestseller",
   },
 ];

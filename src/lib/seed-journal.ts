@@ -9,8 +9,8 @@ const posts = [
     slug: "how-to-wear-a-mehndi-gajra",
     excerpt:
       "Simple ways to style a handmade crochet gajra for mehndi — on the wrist, in a bun, or paired with clips.",
-    coverImage: "/products/dawat/gajra.jpg",
-    coverAlt: "Handmade crochet mehndi gajra — ZAYUNE",
+    coverImage: "/editorial/blog-mehndi-florals.jpg",
+    coverAlt: "Handmade crochet floral arrangements for mehndi styling",
     seoTitle: "How to Wear a Mehndi Gajra | ZAYUNE Journal",
     seoDescription:
       "Learn how to wear a handmade crochet mehndi gajra — wrist, bun, and clip pairings from ZAYUNE Pakistan.",
@@ -28,8 +28,8 @@ Shop the Mehndi Edit for ready colourways, or WhatsApp ZAYUNE for a custom palet
     slug: "best-winter-beanies-pakistan",
     excerpt:
       "Fit, yarn, brim, and colour tips for buying a handmade crochet beanie that actually gets worn all season.",
-    coverImage: "/products/winter/beanie.jpg",
-    coverAlt: "Handmade crochet beanie — ZAYUNE",
+    coverImage: "/editorial/blog-winter-beanie.jpg",
+    coverAlt: "Soft winter beanie in natural light — handmade crochet guide",
     seoTitle: "Best Winter Beanies in Pakistan | ZAYUNE Journal",
     seoDescription:
       "What to look for in a winter crochet beanie in Pakistan — fit, yarn, brim, and gifting tips from ZAYUNE Rawalpindi.",
@@ -47,8 +47,8 @@ ZAYUNE finishes beanies by hand in Satellite Town, Rawalpindi, with seasonal pri
     slug: "how-to-wash-handmade-crochet",
     excerpt:
       "Gentle care that keeps stitches tidy — hand wash, reshape, and store tips for beanies, scarves, and gajras.",
-    coverImage: "/products/winter/scarf.jpg",
-    coverAlt: "Chunky crochet scarf texture — ZAYUNE",
+    coverImage: "/editorial/blog-care-yarn.jpg",
+    coverAlt: "Yarn, crochet flowers and tea — gentle crochet care mood",
     seoTitle: "How to Wash Handmade Crochet | ZAYUNE Journal",
     seoDescription:
       "How to wash handmade crochet beanies, scarves, and gajras — cool water, reshape flat, and storage tips from ZAYUNE.",
@@ -66,8 +66,8 @@ When in doubt, WhatsApp the studio with a photo — we will tell you the safest 
     slug: "crochet-gift-ideas-winter-pakistan",
     excerpt:
       "Giftable handmade crochet under common budgets — beanies, scarves, baby loveys, cozies, and mehndi florals.",
-    coverImage: "/products/encore/baby-blanket.jpg",
-    coverAlt: "Handmade crochet baby blanket gift — ZAYUNE",
+    coverImage: "/editorial/blog-pink-yarn.jpg",
+    coverAlt: "Soft pink yarn and needles — winter crochet gift ideas",
     seoTitle: "Crochet Gift Ideas for Winter Pakistan | ZAYUNE",
     seoDescription:
       "Handmade crochet gift ideas for winter in Pakistan — beanies, scarves, baby blankets, cozies, and mehndi florals from ZAYUNE.",
@@ -85,8 +85,8 @@ Browse the full shop or jump to Baby & Kids, Beanies, and Bags for ready gift pa
     slug: "butterfly-crochet-sweater-style",
     excerpt:
       "Why tapestry monarch-wing colourwork stands out, and how to wear a handmade butterfly sweater in Pakistan.",
-    coverImage: "/products/atelier/butterfly-sweater.jpg",
-    coverAlt: "Butterfly crochet sweater tapestry wings — ZAYUNE",
+    coverImage: "/editorial/blog-sweater-stack.jpg",
+    coverAlt: "Stack of cozy knitted sweaters in soft light",
     seoTitle: "Butterfly Crochet Sweater Style Guide | ZAYUNE",
     seoDescription:
       "What makes a tapestry butterfly crochet sweater special — monarch wing colourwork, fit notes, and styling from ZAYUNE.",
@@ -104,8 +104,8 @@ See the Butterfly Crochet Sweater on the shop when you are ready to order.`,
     slug: "granny-square-bags-everyday-carry",
     excerpt:
       "How a crochet market tote earns a spot in daily rotation — packing, care, and colour tips.",
-    coverImage: "/products/encore/market-bag.jpg",
-    coverAlt: "Granny square crochet market bag — ZAYUNE",
+    coverImage: "/editorial/banner-crochet-bags.jpg",
+    coverAlt: "Beige and white handmade crochet bags — everyday carry",
     seoTitle: "Granny Square Crochet Bags Pakistan | ZAYUNE Journal",
     seoDescription:
       "Why granny square crochet market bags work for everyday carry in Pakistan — packing, care, and colour tips from ZAYUNE.",

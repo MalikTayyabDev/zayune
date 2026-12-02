@@ -143,7 +143,7 @@ export default async function HomePage() {
           <div className="relative aspect-[4/5] overflow-hidden bg-stone/40">
             <Image
               src={siteImages.studio.flowersBook}
-              alt="Hands finishing crochet flowers in the ZAYUNE studio"
+              alt="Handmade crochet flowers in soft studio light — ZAYUNE"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"
