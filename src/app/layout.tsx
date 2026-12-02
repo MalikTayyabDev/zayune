@@ -44,12 +44,10 @@ const cormorant = Cormorant_Garamond({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default:
-      "ZAYUNE — Handmade Crochet Accessories | Pakistan",
+    default: "ZAYUNE — Handmade Crochet from Pakistan",
     template: "%s · ZAYUNE",
   },
   description: siteConfig.description,
-  keywords: siteConfig.focusKeywords,
   authors: [{ name: "ZAYUNE" }],
   creator: "ZAYUNE",
   publisher: "ZAYUNE",
@@ -66,12 +64,14 @@ export const metadata: Metadata = {
         url: "/og.png",
         width: 1200,
         height: 630,
-        alt: "ZAYUNE — handmade crochet accessories from Pakistan",
+        alt: "ZAYUNE — handmade crochet clothing and accessories from Pakistan",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
+    site: "@zayune.pk",
+    creator: "@zayune.pk",
     title: "ZAYUNE — Designed, not just made.",
     description: siteConfig.description,
     images: ["/og.png"],
@@ -110,7 +110,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${bodoni.variable} ${inter.variable} ${cormorant.variable}`}>
+    <html lang="en-PK" className={`${bodoni.variable} ${inter.variable} ${cormorant.variable}`}>
       <body>
         {/* beforeInteractive puts the tag in initial HTML so Google Tag Assistant can detect it */}
         <Script

@@ -115,7 +115,7 @@ export function Footer() {
         <div className="rule-brass mt-14 opacity-40" />
 
         <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-          <div className="flex items-center gap-5 text-nav text-porcelain/55">
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-nav text-porcelain/55">
             <a
               href={siteConfig.instagram}
               target="_blank"
@@ -134,6 +134,13 @@ export function Footer() {
             >
               <WhatsAppIcon size={14} className="text-current" />
               {siteConfig.phoneDisplay}
+            </a>
+            <CopperStar size={10} />
+            <a
+              href={`mailto:${siteConfig.email}`}
+              className="transition-colors hover:text-brass"
+            >
+              {siteConfig.email}
             </a>
           </div>
           <div className="flex flex-col items-start gap-2 sm:items-end">

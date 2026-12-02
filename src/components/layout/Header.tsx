@@ -125,7 +125,7 @@ export function Header() {
             <div className="flex items-center gap-2">
               <CopperStar size={10} animated className="text-brass" />
               <p className="text-[10px] uppercase tracking-nav text-porcelain/55">
-                Crochet handmade accessories
+                Handmade crochet clothing & accessories
               </p>
             </div>
 

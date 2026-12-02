@@ -40,7 +40,7 @@ const replies: { match: RegExp; answer: string }[] = [
   {
     match: /jewel|earring|pendant|keychain|charm/i,
     answer:
-      "ZAYUNE is crochet accessories only now — browse beanies, scarves, gajras, and flower clips in Shop, or request a custom crochet piece.",
+      "ZAYUNE makes handmade crochet clothing and accessories — browse sweaters, beanies, scarves, gajras, baby gifts, and bags in Shop, or request a custom piece.",
   },
   {
     match: /ship|delivery|cod|cash/i,

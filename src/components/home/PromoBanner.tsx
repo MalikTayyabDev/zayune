@@ -13,11 +13,11 @@ export function PromoBanner() {
             Gift-ready crochet
           </p>
           <h2 className="mt-2 font-display text-3xl text-aubergine sm:text-4xl">
-            Best-loved handmade accessories
+            Best-loved handmade crochet
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-aubergine/65">
-            Explore our most-requested beanies, scarves, gajras, and flower clips —
-            or join the waitlist when a colorway sells out.
+            Explore our most-requested sweaters, beanies, scarves, gajras, and
+            flower clips — or join the waitlist when a colorway sells out.
           </p>
           <div className="mt-6 flex flex-wrap gap-4">
             <Link
@@ -25,7 +25,7 @@ export function PromoBanner() {
               className="inline-flex items-center gap-2 bg-aubergine px-6 py-3 text-[11px] uppercase tracking-nav text-porcelain"
             >
               <Icon icon={Flower2} size={14} className="text-brass" />
-              Shop best sellers
+              Shop best-selling crochet
             </Link>
             <Link
               href="/account/register"

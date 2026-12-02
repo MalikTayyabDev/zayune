@@ -50,7 +50,7 @@ export default function AboutPage() {
               first line, then finished by hand in the studio.
             </p>
             <p>
-              Today we make handmade crochet accessories and{" "}
+              Today we make handmade crochet clothing, accessories, and{" "}
               <Link href="/custom" className="text-copper hover:underline">
                 custom crochet orders
               </Link>

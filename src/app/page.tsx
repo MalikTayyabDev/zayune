@@ -26,24 +26,12 @@ import { siteImages } from "@/lib/site-images";
 import { isStoreComingSoon } from "@/lib/store-mode";
 
 export const metadata = pageMetadata({
-  title: "ZAYUNE — Handmade Crochet Accessories | Pakistan",
+  title: "ZAYUNE — Handmade Crochet from Pakistan",
   description:
-    "Shop handmade crochet beanies, scarves, gajras, flower clips and winter warmers from ZAYUNE in Rawalpindi — crochet accessories only, custom orders on WhatsApp.",
+    "Shop handmade crochet sweaters, beanies, scarves, gajras, baby gifts and bags from ZAYUNE Rawalpindi — custom orders on WhatsApp.",
   path: "/",
   image: "/og.png",
   absoluteTitle: true,
-  keywords: [
-    "buy crochet online Pakistan",
-    "crochet shop Pakistan",
-    "handmade gifts Pakistan",
-    "winter crochet Pakistan",
-    "mehndi crochet accessories",
-    "handmade crochet beanie Rawalpindi",
-    "chunky crochet scarf Pakistan",
-    "handmade crochet gajra for mehndi Pakistan",
-    "custom colour crochet beanie Rawalpindi",
-    "designer crochet accessories shipped across Pakistan",
-  ],
 });
 
 export default async function HomePage() {

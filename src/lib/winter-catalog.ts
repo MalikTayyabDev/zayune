@@ -385,7 +385,7 @@ export const winterProducts: WinterProductSeed[] = [
     ],
   },
   {
-    name: "Crochet Flower Hair Clips & Gajras",
+    name: "Crochet Floral Hair Set — Clips + Gajra",
     slug: "crochet-flower-hair-clips-gajras",
     sku: "ZAY-WIN-HAIR",
     categorySlug: "hair-accessories",
@@ -400,10 +400,11 @@ export const winterProducts: WinterProductSeed[] = [
     stock: 30,
     leadTimeDays: null,
     featured: true,
-    seoTitle: "Crochet Flower Hair Clips & Gajras Pakistan | ZAYUNE",
+    seoTitle: "Crochet Floral Hair Set Clips + Gajra Pakistan | ZAYUNE",
     seoDescription:
-      "Buy handmade crochet flower hair clips and gajras from ZAYUNE. Easy upsell winter accessories for everyday and mehndi — seasonal pricing.",
+      "Buy a handmade crochet floral hair set — clips plus gajra — from ZAYUNE. Everyday and wedding-week styling, seasonal pricing.",
     tags: [
+      "crochet floral hair set",
       "crochet flower hair clip",
       "gajra handmade",
       "mehndi accessories",

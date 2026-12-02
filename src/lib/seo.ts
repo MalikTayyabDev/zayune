@@ -11,7 +11,7 @@ type PageMetaInput = {
   noIndex?: boolean;
   /** Skip the root title template (homepage / titles that already include the brand). */
   absoluteTitle?: boolean;
-  /** Extra focus keywords merged with site defaults. */
+  /** Ignored — Google does not use meta keywords; kept optional for call-site compat. */
   keywords?: string[];
 };
 
@@ -21,7 +21,7 @@ export function absoluteUrl(path = "/"): string {
   return `${base}${path.startsWith("/") ? path : `/${path}`}`;
 }
 
-/** Consistent title, description, self-canonical, keywords, and social tags. */
+/** Consistent title, description, self-canonical, and social tags. */
 export function pageMetadata({
   title,
   description,
@@ -29,18 +29,14 @@ export function pageMetadata({
   image,
   noIndex,
   absoluteTitle,
-  keywords = [],
 }: PageMetaInput): Metadata {
   const url = absoluteUrl(path);
   const ogImage = image || "/og.png";
-  const mergedKeywords = Array.from(
-    new Set([...siteConfig.focusKeywords, ...keywords])
-  );
+  const twitterHandle = siteConfig.instagramHandle.replace(/^@/, "");
 
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,
-    keywords: mergedKeywords,
     alternates: { canonical: url },
     openGraph: {
       title,
@@ -60,6 +56,8 @@ export function pageMetadata({
     },
     twitter: {
       card: "summary_large_image",
+      site: `@${twitterHandle}`,
+      creator: `@${twitterHandle}`,
       title,
       description,
       images: [ogImage],

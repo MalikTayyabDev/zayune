@@ -204,8 +204,13 @@ export default async function ProductPage({ params }: Props) {
               {formatPrice(product.price, product.currency)}
             </p>
             {compareAt && compareAt > product.price && (
-              <p className="text-sm text-aubergine/40 line-through">
-                {formatPrice(compareAt, product.currency)}
+              <p className="text-sm text-aubergine/40">
+                <span className="line-through">
+                  {formatPrice(compareAt, product.currency)}
+                </span>
+                <span className="ml-2 text-[10px] uppercase tracking-nav text-copper">
+                  Seasonal sale price
+                </span>
               </p>
             )}
           </div>

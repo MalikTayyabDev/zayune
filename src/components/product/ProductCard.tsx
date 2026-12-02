@@ -270,8 +270,14 @@ export function ProductCard({ product, showQuickAdd = true }: Props) {
               {formatPrice(price, product.currency)}
             </p>
             {product.compareAtPrice && product.compareAtPrice > price && (
-              <p className="text-xs text-aubergine/35 line-through">
-                {formatPrice(product.compareAtPrice, product.currency)}
+              <p className="text-xs text-aubergine/35">
+                <span className="sr-only">Was </span>
+                <span className="line-through">
+                  {formatPrice(product.compareAtPrice, product.currency)}
+                </span>
+                <span className="ml-1.5 text-[10px] uppercase tracking-nav text-copper not-italic no-underline">
+                  Sale
+                </span>
               </p>
             )}
             {product.isBundle && (

@@ -63,7 +63,7 @@ export function CollectionBanners() {
               href="/shop"
               className="inline-flex items-center gap-1.5 text-nav text-copper transition-colors hover:text-aubergine"
             >
-              Shop all
+              Shop all crochet
               <Icon icon={ArrowUpRight} size={14} />
             </Link>
           </div>

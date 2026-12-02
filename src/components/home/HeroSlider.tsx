@@ -128,10 +128,14 @@ export function HeroSlider() {
           <div className="mt-5 h-px w-14 bg-brass/80 hero-copy-in [animation-delay:80ms]" />
 
           <h1 className="mt-6 font-display text-3xl leading-[1.12] !text-white sm:text-4xl md:text-[2.75rem] hero-copy-in [animation-delay:140ms]">
-            {slide.title}
+            Handmade crochet from Pakistan.
           </h1>
 
-          <p className="mt-4 max-w-md text-sm leading-relaxed text-white/80 sm:text-base hero-copy-in [animation-delay:220ms]">
+          <p className="mt-4 font-display text-xl leading-snug !text-white/90 sm:text-2xl hero-copy-in [animation-delay:180ms]">
+            {slide.title}
+          </p>
+
+          <p className="mt-3 max-w-md text-sm leading-relaxed text-white/80 sm:text-base hero-copy-in [animation-delay:220ms]">
             {slide.subtitle}
           </p>
 
@@ -149,7 +153,7 @@ export function HeroSlider() {
               href="/shop"
               className="text-nav !text-white/75 underline-offset-4 transition hover:!text-brass hover:underline"
             >
-              Browse all pieces
+              Shop crochet clothing & accessories
             </Link>
           </div>
         </div>

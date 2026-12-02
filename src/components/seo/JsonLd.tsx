@@ -22,6 +22,14 @@ const merchantReturnPolicy = (base: string) => ({
 export function OrganizationJsonLd() {
   const base = siteConfig.url.replace(/\/$/, "");
 
+  const postalAddress = {
+    "@type": "PostalAddress",
+    streetAddress: siteConfig.address.street,
+    addressLocality: siteConfig.address.city,
+    addressRegion: siteConfig.address.region,
+    addressCountry: siteConfig.address.countryCode,
+  };
+
   const organization = {
     "@context": "https://schema.org",
     "@type": ["Organization", "OnlineStore"],
@@ -48,23 +56,11 @@ export function OrganizationJsonLd() {
         name: "Pakistan",
       },
     ],
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: siteConfig.address.street,
-      addressLocality: siteConfig.address.city,
-      addressRegion: siteConfig.address.region,
-      addressCountry: siteConfig.address.countryCode,
-    },
+    address: postalAddress,
     location: {
       "@type": "Place",
       name: "ZAYUNE Studio",
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: siteConfig.address.street,
-        addressLocality: siteConfig.address.city,
-        addressRegion: siteConfig.address.region,
-        addressCountry: siteConfig.address.countryCode,
-      },
+      address: postalAddress,
     },
     contactPoint: [
       {
@@ -96,15 +92,52 @@ export function OrganizationJsonLd() {
         "@type": "Offer",
         itemOffered: {
           "@type": "Service",
-          name: "Custom crochet & handmade accessories",
+          name: "Custom handmade crochet clothing & accessories",
           description:
-            "Made-to-order crochet accessories and custom colorways from ZAYUNE Pakistan.",
+            "Made-to-order crochet sweaters, accessories, and custom colorways from ZAYUNE Pakistan.",
         },
       },
     ],
     priceRange: "$$",
     currenciesAccepted: "PKR",
     paymentAccepted: "Cash, Bank Transfer",
+  };
+
+  const localBusiness = {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "@id": `${base}/#studio`,
+    name: "ZAYUNE Studio",
+    image: `${base}/og.png`,
+    url: base,
+    telephone: siteConfig.phoneE164,
+    email: siteConfig.email,
+    description: siteConfig.description,
+    address: postalAddress,
+    areaServed: "PK",
+    priceRange: "$$",
+    currenciesAccepted: "PKR",
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+        ],
+        opens: "10:00",
+        closes: "18:00",
+      },
+    ],
+    sameAs: siteConfig.sameAs,
+    parentOrganization: {
+      "@type": "Organization",
+      name: siteConfig.name,
+      url: base,
+    },
   };
 
   const website = {
@@ -134,6 +167,10 @@ export function OrganizationJsonLd() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(organization) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusiness) }}
       />
       <script
         type="application/ld+json"

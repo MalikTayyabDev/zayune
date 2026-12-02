@@ -13,6 +13,11 @@ import { siteConfig, whatsappHref } from "@/lib/site";
 
 const collectionLinks = [
   {
+    href: "/shop/sweaters-cardigans",
+    label: "Crochet sweaters & cardigans",
+    note: "Butterfly & granny",
+  },
+  {
     href: "/shop/beanies-hats",
     label: "Crochet beanies & hats",
     note: "Winter bestseller",
@@ -23,29 +28,14 @@ const collectionLinks = [
     note: "Bundle-ready",
   },
   {
-    href: "/shop/gloves-warmers",
-    label: "Fingerless gloves",
-    note: "Gift staple",
+    href: "/shop/baby-kids",
+    label: "Baby blankets & kids gifts",
+    note: "Shower-ready",
   },
   {
-    href: "/shop/ponchos-shrugs",
-    label: "Ponchos & shrugs",
-    note: "Statement layer",
-  },
-  {
-    href: "/shop/ear-warmers",
-    label: "Ear warmers & headbands",
-    note: "Easy add-on",
-  },
-  {
-    href: "/shop/boot-cuffs",
-    label: "Boot cuffs",
-    note: "Niche winter",
-  },
-  {
-    href: "/shop/hair-accessories",
-    label: "Flower clips & gajras",
-    note: "Mehndi-ready",
+    href: "/shop/bags-pouches",
+    label: "Crochet totes & pouches",
+    note: "Everyday carry",
   },
   {
     href: "/shop/mehndi",
@@ -53,14 +43,34 @@ const collectionLinks = [
     note: "Gajras & clips",
   },
   {
+    href: "/shop/hair-accessories",
+    label: "Flower clips & gajras",
+    note: "Mehndi-ready",
+  },
+  {
+    href: "/shop/home-desk",
+    label: "Coasters & desk gifts",
+    note: "Home edit",
+  },
+  {
+    href: "/shop/tops-layers",
+    label: "Cropped covers & layers",
+    note: "Light crochet",
+  },
+  {
+    href: "/shop/gloves-warmers",
+    label: "Fingerless gloves",
+    note: "Gift staple",
+  },
+  {
     href: "/shop/ornaments-gifts",
     label: "Ornaments & gift toppers",
     note: "Holiday sets",
   },
   {
-    href: "/shop/bags-pouches",
-    label: "Crochet totes & pouches",
-    note: "Everyday carry",
+    href: "/shop/ponchos-shrugs",
+    label: "Ponchos & shrugs",
+    note: "Statement layer",
   },
 ];
 
@@ -81,7 +91,7 @@ export function HomeSeoBlock() {
             Winter Special · Satellite Town, Rawalpindi
           </p>
           <h2 className="mt-3 font-display text-3xl text-aubergine sm:text-4xl">
-            Handmade crochet accessories from Pakistan
+            Handmade crochet clothing & accessories from Pakistan
           </h2>
           <div className="mt-5 space-y-3 text-sm leading-relaxed text-aubergine/70 sm:text-base">
             {homeSeoParagraphs.map((p) => (
@@ -90,7 +100,7 @@ export function HomeSeoBlock() {
           </div>
           <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm">
             <Link href="/shop" className="text-copper hover:underline">
-              Shop all pieces
+              Shop crochet clothing & accessories
             </Link>
             <Link href="/custom" className="text-copper hover:underline">
               Custom orders
@@ -166,11 +176,14 @@ export function HomeSeoBlock() {
 }
 
 export function ShopSeoIntro() {
+  const paragraphs = shopIntro.split(/\n\n+/).filter(Boolean);
   return (
     <div className="mt-8 space-y-5">
-      <p className="max-w-2xl text-sm leading-relaxed text-aubergine/70 sm:text-base">
-        {shopIntro}
-      </p>
+      <div className="max-w-2xl space-y-3 text-sm leading-relaxed text-aubergine/70 sm:text-base">
+        {paragraphs.map((p) => (
+          <p key={p.slice(0, 40)}>{p}</p>
+        ))}
+      </div>
       <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-5">
         {collectionLinks.map((link) => (
           <li key={link.href}>
@@ -201,9 +214,13 @@ export function CollectionSeoCopy({
 
   if (!body) return null;
 
+  const paragraphs = body.split(/\n\n+/).filter(Boolean);
+
   return (
     <div className="mt-8 max-w-2xl space-y-4 text-sm leading-relaxed text-aubergine/70 sm:text-base">
-      <p>{body}</p>
+      {paragraphs.map((p) => (
+        <p key={p.slice(0, 48)}>{p}</p>
+      ))}
       <p>
         Prefer something personal?{" "}
         <Link href="/custom" className="text-copper hover:underline">

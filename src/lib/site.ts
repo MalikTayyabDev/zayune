@@ -40,7 +40,7 @@ export const siteConfig = {
   tagline: "Designed, not just made.",
   supportingLine: "Tiny things, big vibes.",
   description:
-    "ZAYUNE makes handmade crochet accessories in Satellite Town, Rawalpindi, Pakistan — beanies, scarves, gajras, flower clips, and custom crochet orders finished by hand.",
+    "ZAYUNE makes handmade crochet clothing and accessories in Rawalpindi — sweaters, beanies, scarves, gajras, baby gifts, and bags finished by hand.",
   url: resolvePublicSiteUrl(),
   locale: "en_PK",
   instagram:
