@@ -2,6 +2,7 @@ import {
   isHiddenStorefrontCategory,
   isJewelryProductSlug,
 } from "@/lib/jewelry-slugs";
+import { prisma } from "@/lib/prisma";
 import { getCategories, getProducts } from "@/lib/products";
 import { siteConfig } from "@/lib/site";
 import { isStoreComingSoon } from "@/lib/store-mode";
@@ -61,6 +62,7 @@ export function getBrandSitemapEntries(base: string, now = new Date()): SitemapE
     entry(`${base}/shop`, "0.9", "daily", now),
     entry(`${base}/custom`, "0.9", "weekly", now),
     entry(`${base}/about`, "0.7", "monthly", now),
+    entry(`${base}/journal`, "0.8", "weekly", now),
     entry(`${base}/contact`, "0.7", "monthly", now),
     entry(`${base}/shipping-returns`, "0.4", "monthly", now),
     entry(`${base}/privacy`, "0.3", "yearly", now),
@@ -129,6 +131,26 @@ export async function getSitemapEntries(): Promise<SitemapEntry[]> {
           "0.85",
           "weekly",
           "updatedAt" in product ? product.updatedAt : now
+        )
+      );
+    }
+
+    const posts = await withTimeout(
+      prisma.blogPost.findMany({
+        where: { published: true },
+        select: { slug: true, updatedAt: true, publishedAt: true },
+      }),
+      2000
+    ).catch(() => [] as { slug: string; updatedAt: Date; publishedAt: Date | null }[]);
+
+    for (const post of posts) {
+      if (!post.slug) continue;
+      entries.push(
+        entry(
+          `${base}/journal/${post.slug}`,
+          "0.75",
+          "weekly",
+          post.updatedAt || post.publishedAt || now
         )
       );
     }

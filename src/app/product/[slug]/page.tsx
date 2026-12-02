@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound, permanentRedirect, redirect } from "next/navigation";
 import { AddToCart } from "@/components/product/AddToCart";
 import { ProductGallery } from "@/components/product/ProductGallery";
+import { ProductReviews } from "@/components/product/ProductReviews";
 import { RecentlyViewedTracker } from "@/components/product/RecentlyViewedTracker";
 import { RelatedProducts } from "@/components/product/RelatedProducts";
 import { BreadcrumbJsonLd, ProductJsonLd } from "@/components/seo/JsonLd";
@@ -16,6 +17,10 @@ import {
   getSettings,
 } from "@/lib/products";
 import { prisma } from "@/lib/prisma";
+import {
+  getApprovedReviewsForProduct,
+  getProductReviewStats,
+} from "@/lib/reviews";
 import { pageMetadata } from "@/lib/seo";
 import { isStoreComingSoon } from "@/lib/store-mode";
 import { formatPrice } from "@/lib/utils";
@@ -132,6 +137,11 @@ export default async function ProductPage({ params }: Props) {
       ? product.createdAt.toISOString().slice(0, 10)
       : undefined;
 
+  const [approvedReviews, reviewStats] = await Promise.all([
+    getApprovedReviewsForProduct(product.id),
+    getProductReviewStats(product.id),
+  ]);
+
   return (
     <div className="container-content py-12 sm:py-16">
       <ProductJsonLd
@@ -149,6 +159,19 @@ export default async function ProductPage({ params }: Props) {
           validFrom,
           shippingFlatFee,
           freeShippingOver,
+          aggregateRating:
+            reviewStats.reviewCount > 0
+              ? {
+                  ratingValue: reviewStats.ratingValue,
+                  reviewCount: reviewStats.reviewCount,
+                }
+              : undefined,
+          reviews: approvedReviews.slice(0, 8).map((r) => ({
+            author: r.authorName,
+            datePublished: r.createdAt.toISOString().slice(0, 10),
+            reviewBody: r.body,
+            ratingValue: r.rating,
+          })),
         }}
       />
       <BreadcrumbJsonLd
@@ -269,6 +292,22 @@ export default async function ProductPage({ params }: Props) {
             <DetailBlock title="Styling note" body={product.stylingNote} />
           </div>
         </div>
+      </Reveal>
+
+      <Reveal>
+        <ProductReviews
+          productId={product.id}
+          productName={product.name}
+          averageRating={reviewStats.ratingValue}
+          reviews={approvedReviews.map((r) => ({
+            id: r.id,
+            authorName: r.authorName,
+            rating: r.rating,
+            title: r.title,
+            body: r.body,
+            createdAt: r.createdAt,
+          }))}
+        />
       </Reveal>
 
       <Reveal className="mt-16">

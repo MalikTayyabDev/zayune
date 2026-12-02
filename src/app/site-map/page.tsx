@@ -17,6 +17,7 @@ const staticLinks = [
   { href: "/shop", label: "Shop all pieces" },
   { href: "/custom", label: "Custom orders" },
   { href: "/about", label: "About the studio" },
+  { href: "/journal", label: "Journal guides" },
   { href: "/contact", label: "Contact" },
   { href: "/shipping-returns", label: "Shipping & returns" },
   { href: "/privacy", label: "Privacy policy" },

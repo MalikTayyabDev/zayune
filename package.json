@@ -15,6 +15,7 @@
     "db:seed-dawat": "tsx prisma/seed-dawat-products.ts",
     "db:seed-atelier": "tsx prisma/seed-atelier-products.ts",
     "db:seed-encore": "tsx prisma/seed-encore-products.ts",
+    "db:seed-journal": "tsx prisma/seed-journal.ts",
     "db:studio": "prisma studio",
     "postinstall": "prisma generate"
   },

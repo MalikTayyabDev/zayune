@@ -24,6 +24,7 @@ import { cn } from "@/lib/utils";
 
 const nav = [
   { href: "/shop", label: "Shop all" },
+  { href: "/journal", label: "Journal" },
   { href: "/custom", label: "Custom" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
@@ -240,6 +241,7 @@ export function Header() {
             { href: "/shop/scarves-mufflers", label: "Scarves" },
             { href: "/shop/hair-accessories", label: "Hair" },
             { href: "/shop/mehndi", label: "Mehndi" },
+            { href: "/journal", label: "Journal" },
             { href: "/custom", label: "Custom" },
             { href: "/about", label: "About" },
             { href: "/contact", label: "Contact" },

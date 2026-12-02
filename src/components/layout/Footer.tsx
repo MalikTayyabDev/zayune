@@ -35,6 +35,7 @@ const columns = [
     title: "Studio",
     links: [
       { href: "/about", label: "About" },
+      { href: "/journal", label: "Journal guides" },
       { href: "/contact", label: "Contact" },
       { href: "/shipping-returns", label: "Shipping & returns" },
       { href: "/privacy", label: "Privacy" },
