@@ -21,15 +21,15 @@ export function ProductGallery({ images, productName }: Props) {
 
   if (!current) {
     return (
-      <div className="aspect-[4/5] bg-stone/50 flex items-center justify-center text-sm text-aubergine/50">
+      <div className="flex aspect-square items-center justify-center bg-stone/40 text-sm text-aubergine/50">
         Image forthcoming
       </div>
     );
   }
 
   return (
-    <div className="space-y-4">
-      <div className="relative aspect-[4/5] overflow-hidden bg-stone/40">
+    <div className="space-y-3 sm:space-y-4">
+      <div className="relative aspect-square overflow-hidden bg-stone/30">
         <Image
           key={current.url}
           src={current.url}
@@ -37,7 +37,7 @@ export function ProductGallery({ images, productName }: Props) {
           fill
           priority
           sizes="(max-width: 1024px) 100vw, 50vw"
-          className="object-cover fade-in"
+          className="object-contain fade-in"
         />
       </div>
 
@@ -49,8 +49,9 @@ export function ProductGallery({ images, productName }: Props) {
               type="button"
               onClick={() => setActive(index)}
               aria-label={`View image ${index + 1}`}
+              aria-pressed={active === index}
               className={cn(
-                "relative h-20 w-16 shrink-0 overflow-hidden border transition-colors",
+                "relative h-16 w-16 shrink-0 overflow-hidden border bg-stone/20 transition-colors sm:h-20 sm:w-20",
                 active === index
                   ? "border-aubergine"
                   : "border-transparent opacity-70 hover:opacity-100"
@@ -60,8 +61,8 @@ export function ProductGallery({ images, productName }: Props) {
                 src={image.url}
                 alt={image.alt || `${productName} ${index + 1}`}
                 fill
-                sizes="64px"
-                className="object-cover"
+                sizes="80px"
+                className="object-contain"
               />
             </button>
           ))}
